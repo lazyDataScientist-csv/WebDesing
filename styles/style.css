@@ -1,0 +1,168 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+:root{
+    --color-primario: #000000;
+    --color-secundario: #e5e5e5;
+    --color-terciario: #fca311;
+    --fuente-montserrat: "Montserrat", sans-serif;
+    --fuente-Krona: "Krona One", sans-serif;
+}
+
+
+body{
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    box-sizing: border-box;
+    
+}
+
+
+.header{
+
+    padding: 2% 0% 0% 15%;
+
+}
+
+.navbar{
+    display: flex;
+    gap: 80px;
+}
+
+.menu{
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-secundario);
+    text-decoration: none;
+    
+}
+
+.menu:hover{
+    background-color: var(--color-terciario);
+}
+
+
+.titulo-destaque{
+    color: var(--color-terciario);
+}
+
+.presentacion{
+    display: flex;
+    align-items: center;
+    padding: 3% 8%;
+    justify-content: space-between;
+    gap: 82px;
+
+}
+
+.body_presentacion{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.titulo_main{
+    font-size: 2.25rem;
+    font-family: var(--fuente-Krona);
+
+}
+
+.texto_1{
+    font-size: 1.5rem;
+      font-family: var(--fuente-montserrat);
+
+}
+
+.enlaces{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    
+}
+
+
+.imagen{
+    width: 50%;
+}
+
+.buttons{
+    width: 50%;
+    background-color: var(--color-primario);
+    text-align: center;
+    padding: 21.5px 0px ; 
+    border-radius: 8px;
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-secundario);
+    border: 2px solid var(--color-terciario);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    
+}
+
+
+.buttons:hover{
+
+    background-color: var(--color-terciario);
+
+}
+
+
+
+.redes_sociales{
+    text-align: center;
+    font-family: var(--fuente-Krona);
+    font-size: 1.5rem;
+    font-weight: 400;
+
+}
+
+.footer{
+    background-color: var(--color-terciario);
+    text-align: center;
+    color: var(--color-secundario);
+    padding: 1.5rem;
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+@media (max-width: 1200px){
+
+    .header{
+        padding: 10%;
+    }
+
+    .navbar{
+        justify-content: center;
+    }
+
+
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+
+    .body_presentacion{
+        width: auto;
+
+    }
+}
